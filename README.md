@@ -23,5 +23,5 @@ Visual & hands-on NumPy implementation of Scaled Dot-Product Self-Attention from
 ## Companion Resources
 
 * **Visual Video Walkthrough:** Watch on [Sirius AI Lab (YouTube)](https://youtu.be/uZqHqg8JyeI)
-* **Free 1-Page Visual Cheat Sheet (PDF):** Download on [Gumroad ($0+)]([https://gumroad.com](https://siriusailab.gumroad.com/l/self-attention-cheatsheet)
+* **Free 1-Page Visual Cheat Sheet (PDF):** Download on [Gumroad ($0+)]([Cheatsheet](https://siriusailab.gumroad.com/l/self-attention-cheatsheet)
 * **Complete Interactive Colab Notebook + Full Solution + 10 HD Diagrams:** Get the [Companion Pack on Gumroad](https://siriusailab.gumroad.com/l/self-attention-pack)
